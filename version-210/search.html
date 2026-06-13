@@ -1,0 +1,540 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影片搜索-欧美高清影院</title>
+  <meta name="description" content="在欧美高清影院搜索影片标题、类型、地区和分类内容。">
+  <meta name="keywords" content="欧美,视频,免费观看,最新电影,热播视频,高清播放,正版,搜索,筛选">
+  <meta name="robots" content="index,follow">
+  <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="欧美高清影院">
+      <span class="brand-icon">▶</span>
+      <span>欧美高清影院</span>
+    </a>
+    <nav class="desktop-nav">
+      <a class="nav-link " href="index.html">首页</a><a class="nav-link " href="categories.html">分类</a><a class="nav-link " href="rank.html">排行榜</a><a class="nav-link active" href="search.html">搜索</a>
+      <div class="nav-dropdown">
+        <button class="nav-link nav-drop-button" type="button">频道</button>
+        <div class="dropdown-panel">
+          <a class="dropdown-link" href="category-oumei-movie.html">欧美电影</a><a class="dropdown-link" href="category-hot-series.html">热播剧集</a><a class="dropdown-link" href="category-action-crime.html">动作犯罪</a><a class="dropdown-link" href="category-mystery-thriller.html">悬疑惊悚</a><a class="dropdown-link" href="category-romance-comedy.html">爱情喜剧</a><a class="dropdown-link" href="category-sci-fi-fantasy.html">科幻奇幻</a><a class="dropdown-link" href="category-drama-art.html">剧情文艺</a><a class="dropdown-link" href="category-asia-choice.html">亚洲精选</a>
+        </div>
+      </div>
+    </nav>
+    <form class="header-search" action="search.html" method="get">
+      <input type="search" name="q" placeholder="搜索影片、类型、地区" aria-label="搜索">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="mobile-toggle" type="button" aria-label="打开导航" data-mobile-toggle>☰</button>
+  </div>
+  <div class="mobile-panel" data-mobile-panel>
+    <a href="index.html">首页</a>
+    <a href="categories.html">分类</a>
+    <a href="rank.html">排行榜</a>
+    <a href="search.html">搜索</a>
+    <a href="category-oumei-movie.html">欧美电影</a><a href="category-hot-series.html">热播剧集</a><a href="category-action-crime.html">动作犯罪</a><a href="category-mystery-thriller.html">悬疑惊悚</a><a href="category-romance-comedy.html">爱情喜剧</a><a href="category-sci-fi-fantasy.html">科幻奇幻</a>
+    <form action="search.html" method="get">
+      <input type="search" name="q" placeholder="搜索影片">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="page-main page-title">
+    <h1>影片搜索</h1>
+    <p>输入影片名、类型、地区或关键词，快速查找可播放内容。</p>
+  </div>
+</section>
+<main class="page-main">
+  <form class="search-panel" data-search-form>
+    <input type="search" data-search-input placeholder="输入影片、地区、类型、关键词">
+    <select data-search-category><option value="">全部分类</option><option value="欧美电影">欧美电影</option><option value="热播剧集">热播剧集</option><option value="动作犯罪">动作犯罪</option><option value="悬疑惊悚">悬疑惊悚</option><option value="爱情喜剧">爱情喜剧</option><option value="科幻奇幻">科幻奇幻</option><option value="剧情文艺">剧情文艺</option><option value="亚洲精选">亚洲精选</option><option value="动画少儿">动画少儿</option><option value="综艺纪录">综艺纪录</option></select>
+    <button type="submit">搜索</button>
+  </form>
+  <p class="result-note" data-search-note>推荐内容</p>
+  <div class="movie-grid" data-search-results><article class="movie-card">
+  <a class="poster-link" href="movie-0001.html">
+    <img src="./1.jpg" alt="网中人粤语" loading="lazy">
+    <span class="card-badge">科幻奇幻</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0001.html">网中人粤语</a></h3>
+    <p>网络诈骗受害者化身黑客,用暗网的力量向整个骗局生态发起复仇。</p>
+    <div class="card-meta"><span>2024</span><span>中国香港</span><span>剧集</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0002.html">
+    <img src="./2.jpg" alt="穿着旗袍的女孩" loading="lazy">
+    <span class="card-badge">动作犯罪</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0002.html">穿着旗袍的女孩</a></h3>
+    <p>阿婆去世后留下一件老旧旗袍,孙女穿上后竟穿越回1949年,遇见了年轻时的阿婆和她的恋人。</p>
+    <div class="card-meta"><span>2019</span><span>中国台湾</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0003.html">
+    <img src="./3.jpg" alt="雷德胡克的夏天" loading="lazy">
+    <span class="card-badge">爱情喜剧</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0003.html">雷德胡克的夏天</a></h3>
+    <p>1993年布鲁克林雷德胡克区,四个少年在废弃码头发现一辆沉在水底的警车,车里坐着他们失踪一年的好友。</p>
+    <div class="card-meta"><span>2024</span><span>美国</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0004.html">
+    <img src="./4.jpg" alt="王之逆袭:意志的继承者" loading="lazy">
+    <span class="card-badge">欧美电影</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0004.html">王之逆袭:意志的继承者</a></h3>
+    <p>被驱逐的王子与丧失记忆的圣剑,一起踏上夺回王位与记忆的旅程。</p>
+    <div class="card-meta"><span>2024</span><span>日本/韩国</span><span>动画剧集</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0005.html">
+    <img src="./5.jpg" alt="客厅里的松永先生" loading="lazy">
+    <span class="card-badge">综艺纪录</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0005.html">客厅里的松永先生</a></h3>
+    <p>退休法官松永先生把公寓租给三个年轻人,直到有人在他客厅的茶几下发现一把带血的美工刀。</p>
+    <div class="card-meta"><span>2024</span><span>日本</span><span>电视剧</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0006.html">
+    <img src="./6.jpg" alt="末基劳:英雄崛起" loading="lazy">
+    <span class="card-badge">科幻奇幻</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0006.html">末基劳:英雄崛起</a></h3>
+    <p>19世纪末,一名马来武士以一把短剑对抗英国殖民者的火枪大炮,点燃了举国的反抗之火。</p>
+    <div class="card-meta"><span>2018</span><span>马来西亚</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0007.html">
+    <img src="./7.jpg" alt="独走钢索" loading="lazy">
+    <span class="card-badge">悬疑惊悚</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0007.html">独走钢索</a></h3>
+    <p>一个患有恐高症的高楼清洁工,意外拍到了金融大厦里的谋杀案,而凶手此刻就站在他头顶的楼层往下看。</p>
+    <div class="card-meta"><span>2026</span><span>中国大陆</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0008.html">
+    <img src="./8.jpg" alt="聊斋志异" loading="lazy">
+    <span class="card-badge">动作犯罪</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0008.html">聊斋志异</a></h3>
+    <p>重启经典IP,用现代科学和心理学,重新解构《聊斋》中六十个最诡异的狐鬼故事。</p>
+    <div class="card-meta"><span>2025</span><span>中国</span><span>剧集</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0009.html">
+    <img src="./9.jpg" alt="人狼游戏2:野兽阵营" loading="lazy">
+    <span class="card-badge">热播剧集</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0009.html">人狼游戏2:野兽阵营</a></h3>
+    <p>这一次,拿到狼人牌的玩家不再隐藏,而是决定屠光所有村民。</p>
+    <div class="card-meta"><span>2024</span><span>日本</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0010.html">
+    <img src="./10.jpg" alt="匈奴王·阿提拉" loading="lazy">
+    <span class="card-badge">悬疑惊悚</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0010.html">匈奴王·阿提拉</a></h3>
+    <p>公元五世纪,被遗弃的匈奴男孩阿提拉一步步成为让罗马颤抖的“上帝之鞭”。</p>
+    <div class="card-meta"><span>2025</span><span>美国/匈牙利</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0011.html">
+    <img src="./11.jpg" alt="余下的就是沉默" loading="lazy">
+    <span class="card-badge">欧美电影</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0011.html">余下的就是沉默</a></h3>
+    <p>战争结束二十年,父亲一言不发,儿子用一生去翻译父亲的沉默。</p>
+    <div class="card-meta"><span>2026</span><span>罗马尼亚</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0012.html">
+    <img src="./12.jpg" alt="白色杀机2" loading="lazy">
+    <span class="card-badge">剧情文艺</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0012.html">白色杀机2</a></h3>
+    <p>第一部的幸存杀手隐姓埋名在雪乡做厨师,却被AI换脸技术诬陷成连环杀人魔,被迫重操旧业。</p>
+    <div class="card-meta"><span>2024</span><span>中国香港/韩国</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0013.html">
+    <img src="./13.jpg" alt="海豚湾恋人" loading="lazy">
+    <span class="card-badge">动作犯罪</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0013.html">海豚湾恋人</a></h3>
+    <p>失忆的当红歌星在海豚湾被旧爱认出,她忘记了他,却没忘记当年共同创作的那首定情曲。</p>
+    <div class="card-meta"><span>2023</span><span>台湾</span><span>电视剧</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0014.html">
+    <img src="./14.jpg" alt="爱情呼叫转移" loading="lazy">
+    <span class="card-badge">科幻奇幻</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0014.html">爱情呼叫转移</a></h3>
+    <p>厌倦了七年之痒的丈夫摔门而去,神秘手机让他拥有了 10 次邂逅不同美女的机会,却发现真爱早已在身边。</p>
+    <div class="card-meta"><span>2007</span><span>中国大陆</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0015.html">
+    <img src="./15.jpg" alt="卧底兄弟" loading="lazy">
+    <span class="card-badge">爱情喜剧</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0015.html">卧底兄弟</a></h3>
+    <p>为了破案,硬汉警探不得不假装成自己最看不上的网红软饭男,去接近黑帮老大的妹妹。</p>
+    <div class="card-meta"><span>2024</span><span>美国</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0016.html">
+    <img src="./16.jpg" alt="世界第一群交会" loading="lazy">
+    <span class="card-badge">动作犯罪</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0016.html">世界第一群交会</a></h3>
+    <p>直击北欧最大性派对幕后,探讨它是乌托邦狂欢还是当代欲望坟墓。</p>
+    <div class="card-meta"><span>2024</span><span>丹麦</span><span>纪录片</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0017.html">
+    <img src="./17.jpg" alt="异修罗" loading="lazy">
+    <span class="card-badge">亚洲精选</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0017.html">异修罗</a></h3>
+    <p>十六位被召唤到异世界的“修罗”(转生者)同时被告知,只有最终存活的一人才能获得魔王的力量返回地球。</p>
+    <div class="card-meta"><span>2025</span><span>日本</span><span>动画剧集</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0018.html">
+    <img src="./18.jpg" alt="转角浣纱街" loading="lazy">
+    <span class="card-badge">爱情喜剧</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0018.html">转角浣纱街</a></h3>
+    <p>一条即将拆迁的老街上,十位性格迥异的邻居在最后三个月里上演了笑泪交织的告别。</p>
+    <div class="card-meta"><span>2024</span><span>香港</span><span>电视剧</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0019.html">
+    <img src="./19.jpg" alt="监狱风云粤语" loading="lazy">
+    <span class="card-badge">亚洲精选</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0019.html">监狱风云粤语</a></h3>
+    <p>卧底警察阿正误入黑道控制的私设监狱,他必须在保持身份不暴露的前提下,掀起一场暴动。</p>
+    <div class="card-meta"><span>2024</span><span>中国香港</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0020.html">
+    <img src="./20.jpg" alt="王家欣" loading="lazy">
+    <span class="card-badge">亚洲精选</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0020.html">王家欣</a></h3>
+    <p>为了寻找1997年失联的笔友“王家欣”,一名男子翻遍了全港电话簿。</p>
+    <div class="card-meta"><span>2023</span><span>中国香港</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0021.html">
+    <img src="./21.jpg" alt="性爱夏令营续集" loading="lazy">
+    <span class="card-badge">亚洲精选</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0021.html">性爱夏令营续集</a></h3>
+    <p>上一季的“问题少年”们,这次成了夏令营的辅导员,却发现新营员比他们当年更疯狂。</p>
+    <div class="card-meta"><span>2024</span><span>美国</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0022.html">
+    <img src="./22.jpg" alt="扶桑有狐" loading="lazy">
+    <span class="card-badge">动作犯罪</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0022.html">扶桑有狐</a></h3>
+    <p>末法时代,灵力衰弱的狐妖为寻传说中的扶桑树,与捉妖师结伴西行。</p>
+    <div class="card-meta"><span>2025</span><span>中国大陆</span><span>电视剧</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0023.html">
+    <img src="./23.jpg" alt="莫丽的朝圣" loading="lazy">
+    <span class="card-badge">动画少儿</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0023.html">莫丽的朝圣</a></h3>
+    <p>72岁的莫丽得知自己患癌后,决定拖着买菜小推车徒步500公里,只为兑现对亡夫的承诺。</p>
+    <div class="card-meta"><span>2024</span><span>爱尔兰</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0024.html">
+    <img src="./24.jpg" alt="猫咪不跳舞" loading="lazy">
+    <span class="card-badge">亚洲精选</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0024.html">猫咪不跳舞</a></h3>
+    <p>一只渴望在好莱坞成名的小猫,联手一群被边缘化的动物演员,用一场歌舞秀对抗电影公司的偏见。</p>
+    <div class="card-meta"><span>1997</span><span>美国</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0025.html">
+    <img src="./25.jpg" alt="夜行客" loading="lazy">
+    <span class="card-badge">悬疑惊悚</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0025.html">夜行客</a></h3>
+    <p>每晚开出租车的孤独司机,表面为生计奔波,实则是城市里最顶级的清道夫。</p>
+    <div class="card-meta"><span>2024</span><span>中国香港</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0026.html">
+    <img src="./26.jpg" alt="神秘粉红" loading="lazy">
+    <span class="card-badge">热播剧集</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0026.html">神秘粉红</a></h3>
+    <p>在一个所有颜色都在消失的灰白世界里,只有少女能看到一抹“神秘粉红”,而这抹粉红指向了失踪好友的所在。</p>
+    <div class="card-meta"><span>2026</span><span>日本</span><span>电影/动画</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0027.html">
+    <img src="./27.jpg" alt="我为车狂" loading="lazy">
+    <span class="card-badge">综艺纪录</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0027.html">我为车狂</a></h3>
+    <p>一名自闭症机械天才与一个落魄赛车手组成“废柴搭档”,用垃圾堆里的零件挑战全国改装车大赛。</p>
+    <div class="card-meta"><span>2022</span><span>日本</span><span>剧集</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0028.html">
+    <img src="./28.jpg" alt="说出你的故事" loading="lazy">
+    <span class="card-badge">科幻奇幻</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0028.html">说出你的故事</a></h3>
+    <p>一档揭秘都市传说的爆款播客,在调查“地铁女鬼”真相时,主播自己成了杀人嫌犯。</p>
+    <div class="card-meta"><span>2025</span><span>中国内地</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0029.html">
+    <img src="./29.jpg" alt="即刻毁灭" loading="lazy">
+    <span class="card-badge">亚洲精选</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0029.html">即刻毁灭</a></h3>
+    <p>当一个反社会天才控制了全球核弹,一名退役特种兵必须在6小时内阻止人类毁灭。</p>
+    <div class="card-meta"><span>2026</span><span>美国</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0030.html">
+    <img src="./30.jpg" alt="幻影特攻" loading="lazy">
+    <span class="card-badge">悬疑惊悚</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0030.html">幻影特攻</a></h3>
+    <p>顶级黑客在虚拟货币战争中,被自己的数字替身诬陷,不得不以幻影对抗幻影。</p>
+    <div class="card-meta"><span>2025</span><span>中国香港</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0031.html">
+    <img src="./31.jpg" alt="荒漠杀机" loading="lazy">
+    <span class="card-badge">科幻奇幻</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0031.html">荒漠杀机</a></h3>
+    <p>一对情侣在 66 号公路的荒漠抛锚,拦下了一辆好心卡车,上车后才发现油箱里装的是前一个受害者的血。</p>
+    <div class="card-meta"><span>2025</span><span>美国</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0032.html">
+    <img src="./32.jpg" alt="拜见宫主大人" loading="lazy">
+    <span class="card-badge">剧情文艺</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0032.html">拜见宫主大人</a></h3>
+    <p>现代女总裁穿越进武侠游戏,成了人人喊打的魔教宫主,却用管理学征服了整个江湖。</p>
+    <div class="card-meta"><span>2025</span><span>中国</span><span>剧集</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0033.html">
+    <img src="./33.jpg" alt="孤寒财主" loading="lazy">
+    <span class="card-badge">剧情文艺</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0033.html">孤寒财主</a></h3>
+    <p>全城首富抠门到给妻儿花销都要打借条,死后灵魂被困在一枚硬币里,必须花光它才能投胎。</p>
+    <div class="card-meta"><span>2024</span><span>中国香港</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0034.html">
+    <img src="./34.jpg" alt="克努特·罗克尼" loading="lazy">
+    <span class="card-badge">动画少儿</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0034.html">克努特·罗克尼</a></h3>
+    <p>挪威移民之子、圣母大学传奇教练克努特·罗克尼,如何用“四骑士”战术改变橄榄球,并治愈一个国家的伤痛。</p>
+    <div class="card-meta"><span>2024</span><span>美国</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0035.html">
+    <img src="./35.jpg" alt="大熊猫传奇" loading="lazy">
+    <span class="card-badge">科幻奇幻</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0035.html">大熊猫传奇</a></h3>
+    <p>护林员之女和一只被遗弃的熊猫幼崽,共同穿越暴风雪寻找熊猫种群。</p>
+    <div class="card-meta"><span>2024</span><span>中国大陆</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0036.html">
+    <img src="./36.jpg" alt="爱上查美乐" loading="lazy">
+    <span class="card-badge">综艺纪录</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0036.html">爱上查美乐</a></h3>
+    <p>每次我删除记忆忘记渣男,就会有一个叫查美乐的女孩出现在我生活里。</p>
+    <div class="card-meta"><span>2026</span><span>中国台湾</span><span>剧集</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0037.html">
+    <img src="./37.jpg" alt="交换人生" loading="lazy">
+    <span class="card-badge">动画少儿</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0037.html">交换人生</a></h3>
+    <p>一个厌倦当老爸的中年男人和一个嫌老爸太窝囊的青春期儿子,在雷雨夜互换了身体,并搞砸了对方的入学面试和公司并购。</p>
+    <div class="card-meta"><span>2023</span><span>美国</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0038.html">
+    <img src="./38.jpg" alt="重启人生" loading="lazy">
+    <span class="card-badge">亚洲精选</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0038.html">重启人生</a></h3>
+    <p>一个懊悔半生的中年妇女,每次自杀失败都会回到20岁,她必须在无数次循环中找到自己真正想活的样子。</p>
+    <div class="card-meta"><span>2027</span><span>中国台湾</span><span>电视剧</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0039.html">
+    <img src="./39.jpg" alt="从零到我爱你" loading="lazy">
+    <span class="card-badge">亚洲精选</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0039.html">从零到我爱你</a></h3>
+    <p>一场车祸让他忘记了全世界,却唯独记得如何重新爱上她。</p>
+    <div class="card-meta"><span>2024</span><span>中国大陆</span><span>电影</span></div>
+  </div>
+</article>
+<article class="movie-card">
+  <a class="poster-link" href="movie-0040.html">
+    <img src="./40.jpg" alt="黑色灰姑娘" loading="lazy">
+    <span class="card-badge">亚洲精选</span>
+  </a>
+  <div class="card-body">
+    <h3><a href="movie-0040.html">黑色灰姑娘</a></h3>
+    <p>深肤色的女高中生参加校园选美,她的对手是全校最白的混血女孩。</p>
+    <div class="card-meta"><span>2024</span><span>日本</span><span>剧集</span></div>
+  </div>
+</article>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <div class="footer-brand"><span class="brand-icon">▶</span><strong>欧美高清影院</strong></div>
+      <p>专注于欧美地区影视作品的播放服务，提供高清正版资源，涵盖最新电影与热门剧集，满足不同用户需求。</p>
+    </div>
+    <div>
+      <h3>热门分类</h3>
+      <ul><li><a href="category-oumei-movie.html">欧美电影</a></li><li><a href="category-hot-series.html">热播剧集</a></li><li><a href="category-action-crime.html">动作犯罪</a></li><li><a href="category-mystery-thriller.html">悬疑惊悚</a></li><li><a href="category-romance-comedy.html">爱情喜剧</a></li><li><a href="category-sci-fi-fantasy.html">科幻奇幻</a></li></ul>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="categories.html">分类总览</a></li>
+        <li><a href="rank.html">热度排行</a></li>
+        <li><a href="search.html">影片搜索</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>内容频道</h3>
+      <p>高清电影、热门剧集、动作犯罪、悬疑惊悚、爱情喜剧与科幻奇幻内容持续更新。</p>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 欧美高清影院 版权所有</div>
+</footer>
+<script src="./assets/main.js"></script>
+<script src="./assets/search-data.js"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
